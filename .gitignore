@@ -1,0 +1,9 @@
+*
+
+!.github/workflows/
+!profile/
+!profile/*.svg
+!.gitignore
+!README.md
+!snake.yml
+!grs.yml
